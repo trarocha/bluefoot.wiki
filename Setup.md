@@ -16,7 +16,8 @@
 1. Install the required packages: `pi@pi:~ $ sudo apt-get install python3-smbus i2c-tools`
 2. Run the following command to probe all I2C devices: `pi@pi:~ $ sudo i2cdetect -y 1`
   - The brightness sensor should report as a device responding to address `0x44`. This is because the ISL29125 chip lists the hardware address `0b1000100x` in the datasheet, with the `x` bit being used as a R/W toggle. `i2cdetect` abstracts away reads and writes by shifting the address right by 1, resulting in the value `0x44`.
-3. Run the following command before executing the brightness adjustment program: `sudo chmod a+w /sys/class/backlight/10-0045/brightness`
+3. Run the following command before executing the brightness adjustment program: 
+   `sudo chmod a+w /sys/class/backlight/10-0045/brightness`
 
 ## Flask + Venv Setup (Your Own Linux Machine)
 1. Pull bluefoot repo
