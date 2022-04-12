@@ -11,6 +11,9 @@
   - SSH into the Pi: `$ ssh pi@<IP address>`, enter password
 3. Run all updates: `pi@pi:~ $ sudo apt-get update && sudo apt-get upgrade` (this may take a while)
 4. Pull bluefoot GitHub repository: `pi@pi:~ $ git clone https://github.com/PICOVERAVR/bluefoot`
+5. To turn off the Pi from the terminal: run shutoff.sh or use the command `poweroff -h`
+  - This cannot be done via SSH; you'll need to connect a keyboard.
+  - Wait until the green light has turned off before unplugging.
 
 ## Brightness Sensor Setup
 1. Install the required packages: `pi@pi:~ $ sudo apt-get install python3-smbus i2c-tools`
