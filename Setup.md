@@ -34,5 +34,5 @@
 6. Navigate to bluefoot/src/UI_Integrations
 
 - IMPORTANT: IF DEPLOYING PUBLICLY, GO INTO UI.PY AND DISABLE DEBUG MODE. Debug mode allows for arbitrary code executions from the deployed site. Don't pull a log4j.
-9. Run `python3 UI.py` to deploy the app locally. Navigate to localhost:5000/chungus?desk_token=desk1 in one tab and localhost:5000/smol?desk_token=desk1 in the other.
-10. BEFORE MODIFYING CODE: Read [[Git Collab instructions|Git Collab]] in the Wiki.
+7. Run `python3 UI.py` to deploy the app locally. Navigate to localhost:5000/chungus?desk_token=desk1 in one tab and localhost:5000/smol?desk_token=desk1 in the other.
+8. BEFORE MODIFYING CODE: Read [[Git Collab instructions|Git Collab]] in the Wiki.
