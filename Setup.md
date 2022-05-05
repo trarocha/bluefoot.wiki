@@ -32,8 +32,7 @@
 - The venv comes bundled with pip. The command above installs flask ONLY to the venv, not your system. You must activate the venv using step 5 before deploying your Flask projects
 5. Install turbo-flask: `pip install turbo-flask`
 6. Navigate to bluefoot/src/UI_Integrations
-7. Run `export FLASK_APP=UI.py`
-8. If you want to be in debug mode, run `export FLASK_DEBUG=1`
-- IMPORTANT: DO NOT SET DEBUG MODE IF DEPLOYING PUBLICLY!! Debug mode allows for arbitrary code executions from the deployed site. Don't pull a log4j.
-9. Run `flask run` to deploy the app locally. Navigate to 127.0.0.1:5000 in a browser to view. Don't use localhost:5000 (see issue #10).
+
+- IMPORTANT: IF DEPLOYING PUBLICLY, GO INTO UI.PY AND DISABLE DEBUG MODE. Debug mode allows for arbitrary code executions from the deployed site. Don't pull a log4j.
+9. Run `python3 UI.py` to deploy the app locally. Navigate to localhost:5000/chungus?desk_token=desk1 in one tab and localhost:5000/smol?desk_token=desk1 in the other.
 10. BEFORE MODIFYING CODE: Read [[Git Collab instructions|Git Collab]] in the Wiki.
